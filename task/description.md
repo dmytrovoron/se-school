@@ -11,7 +11,7 @@ Implement the following endpoints:
 - `GET /api/unsubscribe/{token}` - Unsubscribe from release notifications
 - `GET /api/subscriptions?email={email}` - Get all active subscriptions for a given email
 
-> **Note**: `swagger.yaml` file contains API documentation. You can view it using [Swagger Editor](https://editor.swagger.io/). **Changing the contracts is not allowed.**
+> **Note**: [swagger.yaml](./swagger.yaml) file contains API documentation. You can view it using [Swagger Editor](https://editor.swagger.io/). **Changing the contracts is not allowed.**
 
 ## Requirements
 
