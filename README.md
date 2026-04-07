@@ -1,5 +1,3 @@
-# Software Engineering School 5.0
+# Software Engineering School
 
-1. [Code Review](./topics/code_review.md)
-1. [Testing](./topics/testing.md)
-
+[Task description](./task/description.md)
